@@ -8,6 +8,9 @@ nav_order: 2
 ---
 Below is an incomplete list of resources I have been following for AI safety and security. Some other curated collections: [AISafety.com](https://www.aisafety.com/), [AI Safety资源汇总 (知乎)](https://zhuanlan.zhihu.com/p/8372533549). Feel free to email me if something you feel important yet miss here. 
 
+## AI Incidents Collection
+[AI Incident Database](https://incidentdatabase.ai/), [AIM: AI Incidents and Hazards Monitor](https://oecd.ai/en/incidents?utm_source=chatgpt.com)
+
 ## Institutes or Groups
 
 Government: [UK AI Security Institute](https://www.aisi.gov.uk/), [US Center for AI Standards and Innovation (CAISI)](https://www.nist.gov/caisi), [China AI Safety & Development Association (CNAISDA)](https://cnaisi.cn/sy), 
